@@ -1,0 +1,29 @@
+# Compiled class file
+*.class
+
+# Log files
+*.log
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# Build tool directories
+target/
+build/
+bin/
+.gradle/
+
+# VS Code files
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
